@@ -1,0 +1,35 @@
+body{
+    background-color: whitesmoke;
+    flex-direction: column;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+main{
+    background-color: #569;
+    height: 80vh;
+}
+nav{
+    text-align: center;
+    background-color: #48e;
+}
+
+ul{
+    display: inline-block;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    text-decoration: dashed;
+    color: #349;
+    font-size: 18px;
+    text-shadow: 0 0 10px #0009;
+}
+
+footer{
+    text-align: center;
+    margin-top: 15px;
+}
