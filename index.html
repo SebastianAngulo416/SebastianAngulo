@@ -16,10 +16,20 @@
         <div class="portfolio-container">
             <nav class="main-nav">
                 <a href="#" class="main-nav__brand">Sebas<span class="main-nav__brand-accent">.dev</span></a>
+                
+                <input type="checkbox" id="menu-toggle" class="main-nav__checkbox">
+
+                <label for="menu-toggle" class="main-nav__toggle" aria-label="Abrir menú">
+                    <span class="main-nav__toggle-bar"></span>
+                    <span class="main-nav__toggle-bar"></span>
+                    <span class="main-nav__toggle-bar"></span>
+                </label>
+
                 <ul class="main-nav__list">
                     <li><a href="#" class="main-nav__link main-nav__link--active">Inicio</a></li>
                     <li><a href="#proyectos" class="main-nav__link">Proyectos</a></li>
                     <li><a href="#stack" class="main-nav__link">Stack</a></li>
+                    <li><a href="#Educación" class="main-nav__link">Educación</a></li>
                     <li><a href="#contacto" class="main-nav__link">Contacto</a></li>
                 </ul>
             </nav>
@@ -36,8 +46,7 @@
                 <h1 class="hero-info__title">Hola, soy Juan Sebastian Angulo Torres</h1>
                 <h2 class="hero-info__subtitle">Desarrollador Full Stack & Explorador en IA</h2>
                 <p class="hero-info__tagline">
-                    Especializado en construir aplicaciones web robustas desde el backend hasta interfaces dinámicas con
-                    Html, Css, JavaScript, Java y Spring Boot, conectándolas con todas las posibilidades que brinda la Inteligencia Artificial.
+                    Tecnologo en Analisis y Desarrollo de Datos y Explorador en IA.
                 </p>
                 <div class="hero-info__actions">
                     <a href="#contacto" class="hero-info__btn hero-info__btn--primary">Escríbeme</a>
@@ -92,12 +101,12 @@
                                 </svg>
                                 Ver Código
                             </a>
-                            <a href="#" class="project-card__btn project-card__btn--demo">
+                            <!-- <a href="#" class="project-card__btn project-card__btn--demo">
                                 <svg style="width:16px; height:16px; fill:currentColor;" viewBox="0 0 24 24">
                                     <path d="M14 3h7v7h-2V6.41l-9 9L8.59 14l9-9H14V3m-4 2H5v14h14v-5h2v7H3V3h7v2z" />
                                 </svg>
                                 Ver Demo
-                            </a>
+                            </a> -->
                         </div>
                     </div>
                 </article>
@@ -134,17 +143,61 @@
                                 </svg>
                                 Ver Código
                             </a>
-                            <a href="#" class="project-card__btn project-card__btn--demo">
+                            <!-- <a href="#" class="project-card__btn project-card__btn--demo">
                                 <svg style="width:16px; height:16px; fill:currentColor;" viewBox="0 0 24 24">
                                     <path d="M14 3h7v7h-2V6.41l-9 9L8.59 14l9-9H14V3m-4 2H5v14h14v-5h2v7H3V3h7v2z" />
                                 </svg>
                                 Ver Demo
+                            </a> -->
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-card__preview">
+                        <img class="project-card__img" src="ruta-de-tu-imagen-netagora.jpg" alt="Wandary">
+                    </div>
+                    <div class="project-card__body">
+                        <header class="project-card__header">
+                            <h3 class="project-card__title">Blog IA</h3>
+                            <div class="project-card__tech-wrapper">
+                                <span class="project-card__tech-icon"
+                                    style="background-color: #ff9f22; color: #fff;"><i class="bi bi-typescript"></i></span>
+                                <span class="project-card__tech-icon"
+                                    style="background-color: #38bdf8; color: #fff;"><i class="bi bi-filetype-json"></i></span>
+                            </div>
+                        </header>
+
+                        <p class="project-card__description">
+                            Landing page corporativa para una agencia de software, con sistema i18n bilingüe (ES/EN),
+                            SEO técnico avanzado y UI responsive con animaciones personalizadas.
+                        </p>
+                        <p class="project-card__details">
+                            Desarrollé la plataforma completa como Frontend Developer: UI responsive con Tailwind,
+                            arquitectura de componentes con Astro para 0kb de JavaScript innecesario, SEO técnico con
+                            Schema.org JSON-LD, Open Graph, hreflang y metaetiquetas dinámicas.
+                        </p>
+
+                        <div class="project-card__actions">
+                            <a href="#" class="project-card__btn project-card__btn--code">
+                                <svg style="width:16px; height:16px; fill:currentColor;" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                                </svg>
+                                Ver Código
                             </a>
+                            <!-- <a href="#" class="project-card__btn project-card__btn--demo">
+                                <svg style="width:16px; height:16px; fill:currentColor;" viewBox="0 0 24 24">
+                                    <path d="M14 3h7v7h-2V6.41l-9 9L8.59 14l9-9H14V3m-4 2H5v14h14v-5h2v7H3V3h7v2z" />
+                                </svg>
+                                Ver Demo
+                            </a> -->
                         </div>
                     </div>
                 </article>
             </div>
         </section>
+
+        <!--  -->
         <section id="stack" class="tech-stack">
             <div class="portfolio-container">
                 <div class="section-block__header">
@@ -166,11 +219,9 @@
                 </div>
                 <div class="tech-card">
                     <div class="tech-card__icon-wrapper">
-                        <img class="tech-card__icon"
-                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
-                            alt="Express" style="filter: invert(1);">
+                    <img class="tech-card__icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#">
                     </div>
-                    <span class="tech-card__name">Express</span>
+                    <span class="tech-card__name">C#</span>
                 </div>
                 <div class="tech-card">
                     <div class="tech-card__icon-wrapper">
@@ -202,15 +253,6 @@
                     </div>
                     <span class="tech-card__name">JavaScript</span>
                 </div>
-                <div class="tech-card">
-                    <div class="tech-card__icon-wrapper">
-                        <img class="tech-card__icon"
-                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
-                            alt="React">
-                    </div>
-                    <span class="tech-card__name">React</span>
-                </div>
-
                 <div class="tech-card">
                     <div class="tech-card__icon-wrapper">
                         <img class="tech-card__icon"
@@ -221,11 +263,9 @@
                 </div>
                 <div class="tech-card">
                     <div class="tech-card__icon-wrapper">
-                        <img class="tech-card__icon"
-                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
-                            alt="Express" style="filter: invert(1);">
+                    <img class="tech-card__icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#">
                     </div>
-                    <span class="tech-card__name">Express</span>
+                    <span class="tech-card__name">C#</span>
                 </div>
                 <div class="tech-card">
                     <div class="tech-card__icon-wrapper">
@@ -257,20 +297,11 @@
                     </div>
                     <span class="tech-card__name">JavaScript</span>
                 </div>
-                <div class="tech-card">
-                    <div class="tech-card__icon-wrapper">
-                        <img class="tech-card__icon"
-                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
-                            alt="React">
-                    </div>
-                    <span class="tech-card__name">React</span>
-                </div>
-
             </div>
         </section>
 
 
-        <section class="portfolio-container">
+        <section class="portfolio-container" id="Educación">
             <div class="academic-grid">
                 <div class="academic-column">
                     <h2 class="academic-column__title">
@@ -279,7 +310,7 @@
 
                     <div class="timeline">
                         <div class="timeline-item timeline-item--active">
-                            <h3 class="timeline-item__title">Tecnología de Analisis y Desarrollo de Software</h3>
+                            <h3 class="timeline-item__title">Tecnología en Analisis y Desarrollo de Software</h3>
                             <span class="timeline-item__date">2023 &ndash; 2025</span>
                             <p class="timeline-item__institution">Servicio Nacional de Aprendizaje - SENA</p>
                         </div>
@@ -296,7 +327,7 @@
                                 <h3 class="cert-card__title">Bootcamp Programador Junior</h3>
                                 <span class="cert-card__issuer">TalentoTech / Mintic</span>
                             </div>
-                            <a href="#" class="cert-card__link" target="_blank" aria-label="Ver certificado">
+                            <a href="certificados/Certificado_Programacion.pdf" class="cert-card__link" aria-label="Ver certificado" download>
                                 <svg style="width:18px; height:18px; fill:currentColor;" viewBox="0 0 24 24">
                                     <path d="M14 3h7v7h-2V6.41l-9 9L8.59 14l9-9H14V3m-4 2H5v14h14v-5h2v7H3V3h7v2z" />
                                 </svg>
@@ -308,7 +339,7 @@
                                 <h3 class="cert-card__title">Bootcamp Explorador en IA</h3>
                                 <span class="cert-card__issuer">TalentoTech / Mintic </span>
                             </div>
-                            <a href="#" class="cert-card__link" target="_blank" aria-label="Ver certificado">
+                            <a href="certificados/Certificado_Inteligencia_Artificial.pdf" class="cert-card__link" aria-label="Ver certificado" download>
                                 <svg style="width:18px; height:18px; fill:currentColor;" viewBox="0 0 24 24">
                                     <path d="M14 3h7v7h-2V6.41l-9 9L8.59 14l9-9H14V3m-4 2H5v14h14v-5h2v7H3V3h7v2z" />
                                 </svg>
@@ -320,11 +351,11 @@
                                 <h3 class="cert-card__title">Bootcamp Desarrollador Full-Stack/Java</h3>
                                 <span class="cert-card__issuer">Generation Colombia</span>
                             </div>
-                            <a href="#" class="cert-card__link" target="_blank" aria-label="Ver certificado">
+                            <!-- <a href="#" class="cert-card__link" aria-label="Ver certificado">
                                 <svg style="width:18px; height:18px; fill:currentColor;" viewBox="0 0 24 24">
                                     <path d="M14 3h7v7h-2V6.41l-9 9L8.59 14l9-9H14V3m-4 2H5v14h14v-5h2v7H3V3h7v2z" />
                                 </svg>
-                            </a>
+                            </a> -->
                         </div>
                     </div>
                 </div>
@@ -380,7 +411,7 @@
             </form>
 
             <footer class="contact-section__footer">
-                También puedes contactarme directamente a través de <a href="mailto:tu-correo@email.com"
+                También puedes contactarme directamente a través de <a href="mailto:sebastian432torres@gmail.com"
                     class="contact-section__link">email</a> o en mis redes sociales.
             </footer>
 
@@ -388,17 +419,30 @@
 
     </main>
 
+    <div class="regret">
+        <a href="https://web.whatsapp.com/" class="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+    </div>
+
     <footer class="main-footer">
         <div class="portfolio-container main-footer__wrapper">
             <p class="main-footer__copy">&copy; 2026 Sebastian Angulo. Todos los derechos reservados.</p>
             <div class="main-footer__socials">
-                <a href="#" class="main-footer__social-link">LinkedIn</a>
-                <a href="#" class="main-footer__social-link">GitHub</a>
-                <a href="#" class="main-footer__social-link">Email</a>
+                <a href="https://www.linkedin.com/in/juan-sebastian-angulo-torres-desarrollador-software/" class="main-footer__social-link" target="_blank">LinkedIn</a>
+                <a href="https://github.com/SebastianAngulo416" class="main-footer__social-link" target="_blank">GitHub</a>
+                <a href="mailto:sebastian432torres@gmail.com" class="main-footer__social-link" target="_blank">Email</a>
             </div>
         </div>
     </footer>
 
-</body>
 
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.querySelectorAll('.main-nav__link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+            menuToggle.checked = false;
+            });
+        });
+    </script>
+</body>
 </html>
